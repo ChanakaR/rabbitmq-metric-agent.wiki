@@ -27,3 +27,7 @@ Use one of the followings to run the plugin as a background service <br>
 * [upstart](http://upstart.ubuntu.com/)
 * [monit](https://mmonit.com/monit/)
 * [runit](http://smarden.org/runit/)
+
+# References
+1. [https://github.com/newrelic-platform/metrics_publish_java](https://github.com/newrelic-platform/metrics_publish_java)
+2. [https://github.com/newrelic-platform/newrelic_java_wikipedia_plugin](https://github.com/newrelic-platform/newrelic_java_wikipedia_plugin)
