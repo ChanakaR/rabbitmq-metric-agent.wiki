@@ -1,7 +1,7 @@
 # Steps to set up the plugin
 ## Requirements
 1. Java > 1.6
-2. Vaid [New Relic](https://newrelic.com/) account
+2. Valid [New Relic](https://newrelic.com/) account
 
 ## Add configurations
 1. Get a clone from [https://github.com/ChanakaR/rabbitmq-metric-agent.git](https://github.com/ChanakaR/rabbitmq-metric-agent.git).<br>
