@@ -97,7 +97,3 @@ systemctl stop SERVICE_NAME.service # stops the service
 systemctl restart SERVICE_NAME.service # restarts the service
 systemctl status SERVICE_NAME.service # check status of the service
 ```
-***
-## References
-1. [https://github.com/newrelic-platform/metrics_publish_java](https://github.com/newrelic-platform/metrics_publish_java)
-2. [https://github.com/newrelic-platform/newrelic_java_wikipedia_plugin](https://github.com/newrelic-platform/newrelic_java_wikipedia_plugin)
