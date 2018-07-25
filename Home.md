@@ -4,3 +4,8 @@ RabbitMQ metric agent is a RabbitMQ metric publisher plugin for [new relic](http
 # Table of content
 1. [Build the plugin from the scratch](https://github.com/ChanakaR/rabbitmq-metric-agent/wiki/Build-plugin-from-the-scratch).
 2. [Available Metrics](https://github.com/ChanakaR/rabbitmq-metric-agent/wiki/Available-metrics).
+
+***
+# References
+1. [https://github.com/newrelic-platform/metrics_publish_java](https://github.com/newrelic-platform/metrics_publish_java)
+2. [https://github.com/newrelic-platform/newrelic_java_wikipedia_plugin](https://github.com/newrelic-platform/newrelic_java_wikipedia_plugin)
