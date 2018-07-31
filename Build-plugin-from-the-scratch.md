@@ -9,7 +9,7 @@
 Get a clone from [https://github.com/ChanakaR/rabbitmq-metric-agent.git](https://github.com/ChanakaR/rabbitmq-metric-agent.git).<br>
 `git clone https://github.com/ChanakaR/rabbitmq-metric-agent.git` (or direct download the project as a zip)
 
-## Step 2 - Add configration files
+## Step 2 - Add configuration files
 1. Check the **newrelic.template.json** file under **/config** directory and change relevant parameters according to your configuration settings.
 ```
 {
